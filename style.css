@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    width:150px;
+    height: 150px;
+    padding: 20px;
+    text-align: center;
+
+}
+.box1{
+    background-color: cyan;
+    position: absolute;
+    top: 150px;
+    left: 150px;
+}
+.box2{
+    background-color: yellow;
+    position: absolute;
+    top: 150px;
+    left: 470px;
+}
+.box3{
+    background-color: lightgreen;
+    position: absolute;
+    top: 320px;
+    left: 150px;
+}
+.box4{
+    background-color: lightcoral;
+    position: absolute;
+    top: 320px;
+    left: 470px;
+}
